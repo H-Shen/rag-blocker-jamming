@@ -1,0 +1,33 @@
+name: ml_gpu
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  # Core runtime
+  - python=3.10.13
+  - pip
+  - numpy=1.26.4
+  - pandas=2.3.3
+
+  # GPU retrieval / training
+  - pytorch=2.5.1
+  - pytorch-cuda=12.1
+
+  # Experiment / plotting
+  - tqdm=4.66.5
+  - matplotlib=3.9.2
+  - jupyterlab=4.5.6
+  - ipykernel=7.2.0
+  - scikit-learn=1.5.2
+
+  # Python packages used directly by the final codebase
+  - pip:
+      - beir==2.0.0
+      - rank-bm25==0.2.2
+      - accelerate==1.2.1
+      - bitsandbytes==0.45.2
+      - safetensors==0.5.3
+      - sentencepiece==0.2.0
+      - transformers==4.48.3
+      - sentence-transformers==3.4.1

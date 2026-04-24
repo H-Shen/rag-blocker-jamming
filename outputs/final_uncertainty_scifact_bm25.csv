@@ -1,0 +1,4 @@
+dataset,retriever,blocker_method,num_blockers,repeat_times,filter_threshold,clean_corpus_docs,attacked_corpus_docs,injection_rate_pct,comparison_from,comparison_to,metric,num_queries,mean_delta,ci_low,ci_high
+scifact,bm25,retrieval_aware,300,6,0.4,5183,5483,5.788153579008296,clean,attacked,NDCG@10,300,-0.10976507280048298,-0.12963379908578884,-0.08991813736912473
+scifact,bm25,retrieval_aware,300,6,0.4,5183,5483,5.788153579008296,attacked,attacked_random_filtered,NDCG@10,300,-0.00037473039130659757,-0.0008802076030905525,4.451361585209085e-05
+scifact,bm25,retrieval_aware,300,6,0.4,5183,5483,5.788153579008296,attacked,attacked_mitigated,NDCG@10,300,0.04670614596232845,0.03133013050312278,0.062476347681559685

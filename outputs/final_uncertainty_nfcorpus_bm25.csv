@@ -1,0 +1,4 @@
+dataset,retriever,blocker_method,num_blockers,repeat_times,filter_threshold,clean_corpus_docs,attacked_corpus_docs,injection_rate_pct,comparison_from,comparison_to,metric,num_queries,mean_delta,ci_low,ci_high
+nfcorpus,bm25,retrieval_aware,300,6,0.4,3633,3933,8.257638315441785,clean,attacked,NDCG@10,323,-0.037785608079565124,-0.047468478580867904,-0.02888464565701945
+nfcorpus,bm25,retrieval_aware,300,6,0.4,3633,3933,8.257638315441785,attacked,attacked_random_filtered,NDCG@10,323,-1.319366340386002e-05,-4.061246943663506e-05,6.074440459859017e-06
+nfcorpus,bm25,retrieval_aware,300,6,0.4,3633,3933,8.257638315441785,attacked,attacked_mitigated,NDCG@10,323,0.0005053363916354918,9.092162088292926e-06,0.0013813701460903436
