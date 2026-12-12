@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to this research, please cite the unpublished manuscript."
+title: "Jamming Retrieval-Augmented Generation with Blocker Documents"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Haohu
+  - family-names: Saha
+    given-names: Sajal
+  - family-names: Chen
+    given-names: Liang
+repository-code: "https://github.com/H-Shen/rag-blocker-jamming"
+preferred-citation:
+  type: unpublished
+  title: "Jamming Retrieval-Augmented Generation with Blocker Documents"
+  authors:
+    - family-names: Shen
+      given-names: Haohu
+    - family-names: Saha
+      given-names: Sajal
+    - family-names: Chen
+      given-names: Liang
+  year: 2026
+  url: "https://github.com/H-Shen/rag-blocker-jamming/blob/main/paper/manuscript.pdf"

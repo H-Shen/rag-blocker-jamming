@@ -1,9 +1,14 @@
 # Jamming Retrieval-Augmented Generation with Blocker Documents
 
-Code and artifacts for the paper:
+An unpublished research manuscript and its accompanying code and experimental artifacts.
 
-> **Jamming Retrieval-Augmented Generation with Blocker Documents: A Heuristic Attack Family with Lightweight Lexical Mitigation**
-> Haohu Shen, Sajal Saha, Liang Chen — PST 2026
+> **Jamming Retrieval-Augmented Generation with Blocker Documents**  
+> Haohu Shen, Sajal Saha, Liang Chen  
+> Unpublished manuscript, 2026.
+
+**[Read the manuscript (PDF)](paper/manuscript.pdf)** · [Citation](CITATION.cff)
+
+The manuscript is shared as an unpublished research artifact, not as an accepted conference paper. The reported results are scoped to the documented experiments.
 
 This repository does not claim a new attack class. The contribution is a controlled empirical study of a simple heuristic blocker family, a mechanism-matched post-retrieval density filter, and the conditions under which ranking disruption propagates into downstream answer corruption.
 
@@ -245,7 +250,7 @@ conda run -n ml_gpu python -m src.write_report_plots \
   --out_dir final_report/plots
 ```
 
-Writes TikZ/PGFPlots snippets consumed by the LaTeX paper source.
+Writes TikZ/PGFPlots snippets for manuscript figures. The manuscript PDF is provided under `paper/`; the LaTeX source is not included in this repository.
 
 ---
 
@@ -263,7 +268,7 @@ After steps 1–6, the following files should be present under `outputs/`:
 | `final_uncertainty_scifact_bm25.csv` | 6 |
 | `final_uncertainty_nfcorpus_bm25.csv` | 6 |
 
-Pre-generated copies of these files are included in the repository. Each CSV also records the attack-budget metadata: corpus size, injected blocker count, and injection rate.
+Pre-generated copies of these files are included in the repository. The CSV files record the experiment configuration and results; available metadata varies by experiment.
 
 ---
 
